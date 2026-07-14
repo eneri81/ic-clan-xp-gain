@@ -1,0 +1,5 @@
+idle_clans_xp_gain/
+├── .env              # secrets only
+├── config.py         # XP table, constants, JSON helpers
+├── bot.py            # all bot logic (commands, scheduled tasks, embeds)
+└── requirements.txt
